@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="dist/assets/owl.carousel.min.css">
+    <link rel="stylesheet" href="dist/assets/owl.theme.default.min.css">
+    <link rel="stylesheet" href="https://cdn.datatables.net/2.3.2/css/dataTables.dataTables.min.css">
+</head>
+
+<body>
+    <section class="container p-5">
+        <h1 class="mb-5 text-center">Watch <span id="movies" data-target="1000" data-duration="3000">0</span>+ Movies
+            for Free by <span id="hours" data-target="24" data-duration="3000">0</span> Hours</h1>
+        <div class="owl-carousel owl-theme">
+            <div class="item">
+                <img src="chhaava.webp" alt="">
+            </div>
+            <div class="item">
+                <img src="mad.webp" alt="">
+            </div>
+            <div class="item">
+                <img src="sg.webp" alt="">
+            </div>
+            <div class="item">
+                <img src="you.webp" alt="">
+            </div>
+        </div>
+        <div class="table-responsive my-5">
+            <h2 class="text-center  mb-5">Upcoming Batches</h2>
+            <table class="table table-bordered" id="myTable">
+                <thead style="background-color: #f2f2f2;">
+                    <tr>
+                        <th>Course Name</th>
+                        <th>Start Date</th>
+                        <th>Timings</th>
+                        <th>Duration</th>
+                        <th>Trainer</th>
+                    </tr>
+                </thead>
+                <tbody>
+
+                    <tr>
+                        <td>Machine Learning</td>
+                        <td>20-Aug-2025</td>
+                        <td>18:00 - 19:00</td>
+                        <td>2 Months</td>
+                        <td>Erica Dalton</td>
+                    </tr>
+
+                    <tr>
+                        <td>iOS App Development</td>
+                        <td>24-Aug-2025</td>
+                        <td>11:00 - 13:00</td>
+                        <td>2 Months</td>
+                        <td>Jo Richardson</td>
+                    </tr>
+
+                    <tr>
+                        <td>Machine Learning</td>
+                        <td>22-Sep-2025</td>
+                        <td>14:00 - 16:00</td>
+                        <td>6 Weeks</td>
+                        <td>Michael Bridges</td>
+                    </tr>
+
+                    <tr>
+                        <td>Ruby on Rails</td>
+                        <td>03-Sep-2025</td>
+                        <td>6:00 - 8:00</td>
+                        <td>6 Weeks</td>
+                        <td>Rodney Walsh</td>
+                    </tr>
+
+                    <tr>
+                        <td>MERN Full Stack</td>
+                        <td>27-Sep-2025</td>
+                        <td>19:00 - 21:00</td>
+                        <td>6 Weeks</td>
+                        <td>Richard Cooper</td>
+                    </tr>
+
+                    <tr>
+                        <td>Python with Django</td>
+                        <td>22-Sep-2025</td>
+                        <td>17:00 - 18:00</td>
+                        <td>6 Weeks</td>
+                        <td>Rodney Walsh</td>
+                    </tr>
+
+                    <tr>
+                        <td>Python with Django</td>
+                        <td>24-Aug-2025</td>
+                        <td>13:00 - 14:00</td>
+                        <td>2 Months</td>
+                        <td>Jeffrey Randall</td>
+                    </tr>
+
+                    <tr>
+                        <td>Blockchain Basics</td>
+                        <td>08-Sep-2025</td>
+                        <td>14:00 - 16:00</td>
+                        <td>4 Months</td>
+                        <td>Austin Contreras</td>
+                    </tr>
+
+                    <tr>
+                        <td>Android App Development</td>
+                        <td>02-Sep-2025</td>
+                        <td>9:00 - 11:00</td>
+                        <td>2.5 Months</td>
+                        <td>Jason Hall</td>
+                    </tr>
+
+                    <tr>
+                        <td>Android App Development</td>
+                        <td>17-Aug-2025</td>
+                        <td>9:00 - 11:00</td>
+                        <td>2 Months</td>
+                        <td>Michael Bridges</td>
+                    </tr>
+
+                    <tr>
+                        <td>Node.js + Express</td>
+                        <td>25-Aug-2025</td>
+                        <td>14:00 - 15:00</td>
+                        <td>2 Months</td>
+                        <td>Heather Blanchard</td>
+                    </tr>
+
+                    <tr>
+                        <td>Node.js + Express</td>
+                        <td>26-Aug-2025</td>
+                        <td>20:00 - 21:00</td>
+                        <td>2 Months</td>
+                        <td>Austin Contreras</td>
+                    </tr>
+
+                    <tr>
+                        <td>Java Full Stack</td>
+                        <td>24-Sep-2025</td>
+                        <td>18:00 - 20:00</td>
+                        <td>6 Weeks</td>
+                        <td>Richard Cooper</td>
+                    </tr>
+
+                    <tr>
+                        <td>Blockchain Basics</td>
+                        <td>31-Aug-2025</td>
+                        <td>10:00 - 11:00</td>
+                        <td>2.5 Months</td>
+                        <td>James Lawson</td>
+                    </tr>
+
+                    <tr>
+                        <td>Cybersecurity Essentials</td>
+                        <td>15-Sep-2025</td>
+                        <td>13:00 - 14:00</td>
+                        <td>2.5 Months</td>
+                        <td>Richard Cooper</td>
+                    </tr>
+
+                    <tr>
+                        <td>Java Full Stack</td>
+                        <td>09-Aug-2025</td>
+                        <td>19:00 - 21:00</td>
+                        <td>4 Months</td>
+                        <td>Erica Dalton</td>
+                    </tr>
+
+                    <tr>
+                        <td>Ruby on Rails</td>
+                        <td>10-Sep-2025</td>
+                        <td>15:00 - 16:00</td>
+                        <td>4 Months</td>
+                        <td>James Gutierrez</td>
+                    </tr>
+
+                    <tr>
+                        <td>DevOps with AWS</td>
+                        <td>27-Sep-2025</td>
+                        <td>14:00 - 16:00</td>
+                        <td>4 Months</td>
+                        <td>James Gutierrez</td>
+                    </tr>
+
+                    <tr>
+                        <td>iOS App Development</td>
+                        <td>23-Sep-2025</td>
+                        <td>18:00 - 20:00</td>
+                        <td>3 Months</td>
+                        <td>Austin Contreras</td>
+                    </tr>
+
+                    <tr>
+                        <td>Angular Developer</td>
+                        <td>05-Aug-2025</td>
+                        <td>13:00 - 14:00</td>
+                        <td>2.5 Months</td>
+                        <td>Jeffrey Randall</td>
+                    </tr>
+
+                    <tr>
+                        <td>Machine Learning</td>
+                        <td>04-Sep-2025</td>
+                        <td>13:00 - 14:00</td>
+                        <td>4 Months</td>
+                        <td>Erica Dalton</td>
+                    </tr>
+
+                    <tr>
+                        <td>Cybersecurity Essentials</td>
+                        <td>30-Sep-2025</td>
+                        <td>16:00 - 17:00</td>
+                        <td>4 Months</td>
+                        <td>Jeffrey Randall</td>
+                    </tr>
+
+                    <tr>
+                        <td>Android App Development</td>
+                        <td>03-Aug-2025</td>
+                        <td>7:00 - 8:00</td>
+                        <td>2 Months</td>
+                        <td>Amanda Oliver</td>
+                    </tr>
+
+                    <tr>
+                        <td>MERN Full Stack</td>
+                        <td>08-Aug-2025</td>
+                        <td>18:00 - 19:00</td>
+                        <td>4 Months</td>
+                        <td>Michael Bridges</td>
+                    </tr>
+
+                    <tr>
+                        <td>Cloud Computing with Azure</td>
+                        <td>01-Sep-2025</td>
+                        <td>16:00 - 17:00</td>
+                        <td>2 Months</td>
+                        <td>Tommy Rodriguez</td>
+                    </tr>
+
+                    <tr>
+                        <td>iOS App Development</td>
+                        <td>12-Sep-2025</td>
+                        <td>10:00 - 11:00</td>
+                        <td>6 Weeks</td>
+                        <td>Heather Blanchard</td>
+                    </tr>
+
+                    <tr>
+                        <td>PHP with Laravel</td>
+                        <td>15-Aug-2025</td>
+                        <td>10:00 - 11:00</td>
+                        <td>2 Months</td>
+                        <td>Jeffrey Randall</td>
+                    </tr>
+
+                    <tr>
+                        <td>Android App Development</td>
+                        <td>26-Sep-2025</td>
+                        <td>19:00 - 21:00</td>
+                        <td>2 Months</td>
+                        <td>Jennifer Dixon</td>
+                    </tr>
+
+                    <tr>
+                        <td>Blockchain Basics</td>
+                        <td>13-Aug-2025</td>
+                        <td>15:00 - 17:00</td>
+                        <td>6 Weeks</td>
+                        <td>Rodney Walsh</td>
+                    </tr>
+
+                    <tr>
+                        <td>Node.js + Express</td>
+                        <td>28-Sep-2025</td>
+                        <td>15:00 - 17:00</td>
+                        <td>2 Months</td>
+                        <td>Richard Cooper</td>
+                    </tr>
+
+                    <tr>
+                        <td>UI/UX Design</td>
+                        <td>08-Aug-2025</td>
+                        <td>12:00 - 14:00</td>
+                        <td>3 Months</td>
+                        <td>Rodney Walsh</td>
+                    </tr>
+
+                    <tr>
+                        <td>PHP with Laravel</td>
+                        <td>12-Aug-2025</td>
+                        <td>14:00 - 15:00</td>
+                        <td>3 Months</td>
+                        <td>Kenneth Herrera</td>
+                    </tr>
+
+                    <tr>
+                        <td>SQL & Database Design</td>
+                        <td>13-Aug-2025</td>
+                        <td>10:00 - 11:00</td>
+                        <td>2 Months</td>
+                        <td>Deborah Johnson</td>
+                    </tr>
+
+                    <tr>
+                        <td>C++ Programming</td>
+                        <td>08-Sep-2025</td>
+                        <td>16:00 - 18:00</td>
+                        <td>2.5 Months</td>
+                        <td>Amanda Oliver</td>
+                    </tr>
+
+                    <tr>
+                        <td>Blockchain Basics</td>
+                        <td>26-Sep-2025</td>
+                        <td>7:00 - 9:00</td>
+                        <td>4 Months</td>
+                        <td>Dr. William Lozano DVM</td>
+                    </tr>
+
+                    <tr>
+                        <td>Node.js + Express</td>
+                        <td>16-Aug-2025</td>
+                        <td>16:00 - 18:00</td>
+                        <td>2 Months</td>
+                        <td>Jason Hall</td>
+                    </tr>
+
+                    <tr>
+                        <td>JavaScript Bootcamp</td>
+                        <td>03-Aug-2025</td>
+                        <td>8:00 - 10:00</td>
+                        <td>2.5 Months</td>
+                        <td>Peter Wright</td>
+                    </tr>
+
+                    <tr>
+                        <td>Python with Django</td>
+                        <td>31-Aug-2025</td>
+                        <td>12:00 - 13:00</td>
+                        <td>6 Weeks</td>
+                        <td>Michael Bridges</td>
+                    </tr>
+
+                    <tr>
+                        <td>Cloud Computing with Azure</td>
+                        <td>24-Sep-2025</td>
+                        <td>7:00 - 9:00</td>
+                        <td>2 Months</td>
+                        <td>Tommy Rodriguez</td>
+                    </tr>
+
+                    <tr>
+                        <td>C++ Programming</td>
+                        <td>03-Sep-2025</td>
+                        <td>12:00 - 13:00</td>
+                        <td>2 Months</td>
+                        <td>Dr. William Lozano DVM</td>
+                    </tr>
+
+                    <tr>
+                        <td>Angular Developer</td>
+                        <td>06-Sep-2025</td>
+                        <td>9:00 - 10:00</td>
+                        <td>4 Months</td>
+                        <td>Anthony Rivera</td>
+                    </tr>
+
+                    <tr>
+                        <td>DevOps with AWS</td>
+                        <td>16-Aug-2025</td>
+                        <td>9:00 - 11:00</td>
+                        <td>2 Months</td>
+                        <td>Heather Blanchard</td>
+                    </tr>
+
+                    <tr>
+                        <td>PHP with Laravel</td>
+                        <td>11-Aug-2025</td>
+                        <td>8:00 - 9:00</td>
+                        <td>3 Months</td>
+                        <td>Jo Richardson</td>
+                    </tr>
+
+                    <tr>
+                        <td>iOS App Development</td>
+                        <td>08-Aug-2025</td>
+                        <td>12:00 - 14:00</td>
+                        <td>2.5 Months</td>
+                        <td>Kenneth Herrera</td>
+                    </tr>
+
+                    <tr>
+                        <td>Blockchain Basics</td>
+                        <td>22-Aug-2025</td>
+                        <td>14:00 - 15:00</td>
+                        <td>4 Months</td>
+                        <td>Jeffrey Randall</td>
+                    </tr>
+
+                    <tr>
+                        <td>Android App Development</td>
+                        <td>07-Sep-2025</td>
+                        <td>9:00 - 11:00</td>
+                        <td>4 Months</td>
+                        <td>Michael Bridges</td>
+                    </tr>
+
+                    <tr>
+                        <td>Cybersecurity Essentials</td>
+                        <td>24-Sep-2025</td>
+                        <td>6:00 - 8:00</td>
+                        <td>6 Weeks</td>
+                        <td>Richard Cooper</td>
+                    </tr>
+
+                    <tr>
+                        <td>C++ Programming</td>
+                        <td>03-Sep-2025</td>
+                        <td>8:00 - 10:00</td>
+                        <td>4 Months</td>
+                        <td>Erin Howard</td>
+                    </tr>
+
+                    <tr>
+                        <td>iOS App Development</td>
+                        <td>07-Aug-2025</td>
+                        <td>19:00 - 20:00</td>
+                        <td>2 Months</td>
+                        <td>Erin Howard</td>
+                    </tr>
+
+                    <tr>
+                        <td>SQL & Database Design</td>
+                        <td>24-Aug-2025</td>
+                        <td>12:00 - 13:00</td>
+                        <td>2.5 Months</td>
+                        <td>James Lawson</td>
+                    </tr>
+
+                </tbody>
+            </table>
+        </div>
+    </section>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="dist/owl.carousel.min.js"></script>
+    <script src="counterup.js"></script>
+    <script src="https://cdn.datatables.net/2.3.2/js/dataTables.min.js"></script>
+    <script>
+        $('#myTable').DataTable();
+        $('#movies').counterUp()
+        $('#hours').counterUp()
+        $('.owl-carousel').owlCarousel({
+            loop: true,
+            margin: 10,
+            nav: true,
+            autoplay: true,
+            autoplayTimeout: 1000,
+            autoplayHoverPause: true,
+            responsive: {
+                0: {
+                    items: 2
+                },
+                600: {
+                    items: 3
+                },
+                1000: {
+                    items: 7
+                }
+            }
+        })
+    </script>
+</body>
+
+</html>
